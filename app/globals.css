@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: #173d35;
+  background: #fdfbf4;
+  font-family: var(--font-sans), sans-serif;
+}
+
+::selection { background: #c8ed69; }
+
+.display { font-family: var(--font-display), serif; }
+
+.paper-grid {
+  background-image: linear-gradient(rgba(23,61,53,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(23,61,53,.035) 1px, transparent 1px);
+  background-size: 34px 34px;
+}
+
+.wiggle { transform: rotate(-2deg); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .pop { animation: pop .35s ease-out; }
+  @keyframes pop { from { transform: scale(.96); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+}
